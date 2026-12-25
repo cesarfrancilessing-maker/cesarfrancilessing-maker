@@ -49,7 +49,7 @@ Two workers, one auditor. Every change is verified against the original request 
 |---|---|---|
 | **Orca multi-agent system** | orchestrator + implementer + auditor, supervised runs, evidence-based closure | `production` |
 | **Social CRM** | local-first Python + FastAPI + SQLite: 9,378 contacts · 32,882 sessions · 237,227 messages | `production` |
-| **Francilessing Corp landing** | static site on S3 + CloudFront, built to apply to dev credit programs | `shipping` |
+| **[Francilessing Corp landing](https://d3v1cntbm589mp.cloudfront.net)** | static site on S3 + CloudFront, built to apply to dev credit programs | `live` |
 
 > Most repositories here are private by design. Public ones appear as they are released.
 
@@ -90,7 +90,7 @@ Two workers, one auditor. Every change is verified against the original request 
 
 ```text
 email  :: cesar.francilessing@gmail.com
-web    :: landing on AWS CloudFront — link soon
+web    :: https://d3v1cntbm589mp.cloudfront.net
 status :: open to collaboration on AI agents, automation and data
 ```
 
